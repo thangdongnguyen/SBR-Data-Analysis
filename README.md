@@ -50,7 +50,9 @@ Ngoài nhánh chính 30 phút, dự án có thử nghiệm độ nhạy với ng
 Trong quá trình phân đoạn Retail Rocket, visitorid chỉ được sử dụng để xác định ranh giới Session và không được giữ làm khóa người dùng trong dữ liệu phân tích cuối cùng.
 5. Thống kê dùng chung
 Mã nguồn của hàm thống kê được lưu tại:
+
 code/sbr_statistics.py
+
 Hàm sbr_statistics() nhận kết nối DuckDB và một truy vấn SQL trả về ba trường chuẩn hóa:
 Trường	Ý nghĩa
 session_id	Phiên làm việc Mã
