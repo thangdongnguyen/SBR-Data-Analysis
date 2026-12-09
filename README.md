@@ -153,11 +153,8 @@ SBR_Data_Analysis/
 ├── references/
 
 └── results/
-
     ├── figures/
-    
     ├── logs/
-    
     └── tables/
     
 Tên file notebook thực tế có thể khác đôi chút so với tên minh họa trong cây thư mục.
