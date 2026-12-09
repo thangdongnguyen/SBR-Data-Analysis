@@ -178,7 +178,6 @@ stats = sbr_statistics(
     """,
     dataset_name="Example",
     stage="Before"
-    
 )
 
 display(stats["summary"].T)
