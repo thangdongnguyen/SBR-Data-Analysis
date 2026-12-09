@@ -61,6 +61,7 @@ category_id	Danh mục Ma; cho phép NULL
 
 
 Cách tạo hoặc ánh xạ ba trường này có thể khác nhau giữa các dataset. Tuy nhiên, sau khi chuẩn hóa, các thống kê được tính bằng cùng một hàm.
+
 5.1. Các nhóm chỉ tiêu
 Nhóm	Chỉ tiêu chính
 Tổng quan	Tương tác, Phiên làm việc, Mục, Danh mục, Bao phủ danh mục
@@ -78,11 +79,15 @@ Category trong Session	Số Category phân biệt mỗi Session, Mean, Median, P
 - Category coverage được tính trên dữ liệu giữ nguyên các Interaction thiếu Category.
 - Tỷ lệ Session dưới 5 được tính trên số Session có độ dài nhỏ hơn 5 interactions.
 - Tần suất Item được tính từ số lần Item xuất hiện trong tập tương tác đang phân tích.
+
 5.3. Bốn bảng phân phối
 Hàm chung tạo bốn bảng phân phối:
 1. session_length: phân phối độ dài Session.
+
 2. item_frequency: phân phối tần suất Item.
+
 3. category_size: phân phối số Item trong mỗi Category.
+
 4. categories_per_session: phân phối số Category phân biệt trong mỗi Session.
 Hàm đồng thời kiểm tra tổng số đối tượng trong từng bảng phân phối và tổng tỷ lệ. Các bảng phân phối được kiểm tra phải có tổng tỷ lệ xấp xỉ 100%.
 6. Kết quả tổng quan trước và sau tiền xử lý
