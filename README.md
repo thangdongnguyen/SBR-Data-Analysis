@@ -165,7 +165,9 @@ Tên file notebook thực tế có thể khác đôi chút so với tên minh h�
 Môi trường ban đầu được triển khai trên Google Colab. Sau khi đưa thư mục code/ vào Python path và bảo đảm đã cài các thư viện cần thiết, có thể import hàm:
 from sbr_statistics import sbr_statistics
 Ví dụ gọi hàm khi truy vấn đã trả về ba trường chuẩn hóa:
+
 stats = sbr_statistics(
+
     con,
     """
     SELECT
@@ -176,6 +178,7 @@ stats = sbr_statistics(
     """,
     dataset_name="Example",
     stage="Before"
+    
 )
 
 display(stats["summary"].T)
